@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>Title</title>
+</head>
+<body>
+
+
+
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 col-md-12">
+                <div class="form-group">
+                    <label for="Country">Select Country</label>
+                    <select class="form-select" id="Country" onchange="SelectCountry()">
+                        <option selected disabled>Select..</option>
+                        <option>PAKISTAN</option>
+                        <option>QATAR</option>
+                        <option>SAUDIA</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="City">Select City</label>
+                    <select class="form-select" id="City" onchange="SelectCity()">
+                        <option selected disabled>Select..</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="Town">Select </label>
+                    <select class="form-select" id="Town" onchange="SelectTown()">
+                        <option selected disabled>Select..</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+
+<script>
+    function SelectCountry()
+    {
+        var SelCountry=document.getElementById("Country").value;
+         var SelCity= document.getElementById("City");
+         switch(SelCountry)
+         {
+            case "PAKISTAN":SelCity.innerHTML=`
+                <option selected disabled>Select..</option>
+                <option>Karachi</option>
+                <option>Islamabad</option>         
+            `;break;
+            case "QATAR":SelCity.innerHTML=`
+               <option selected disabled>Select..</option>
+                <option>doha</option>           
+            `;break;
+            case "SAUDIA":SelCity.innerHTML=`
+                <option selected disabled>Select..</option>
+                <option>MAKKA</option>
+                <option>MADINA</option>   
+                <option>JEDDAH</option>   
+            `;break;
+         }
+    }
+    function SelectCity()
+    {
+            var SelCity=document.getElementById("City").value;
+            var SelTown= document.getElementById("Town");
+            switch(SelCity)
+            {
+                case "Karachi":SelTown.innerHTML=`
+                    <option selected disabled>Select..</option>
+                    <option>Saddar Town</option>
+                    <option>liyari Town</option>
+                    <option>Malir Town</option>
+                    <option>Steel Town</option>
+                `;break;
+                case "Islamabad":SelTown.innerHTML=`
+                
+                
+                
+                `;break;
+                case "doha":SelTown.innerHTML=`
+                
+                
+                
+                `;break;
+                case "MAKKA":SelTown.innerHTML=`
+                
+                
+                
+                `;break;
+                case "MADINA":SelTown.innerHTML=`
+                
+                
+                
+                `;break;
+                case "JEDDAH":SelTown.innerHTML=`
+                
+                
+                
+                `;break;
+            }
+    }
+    function SelectTown(){}
+</script>
+</body>
+</html> 

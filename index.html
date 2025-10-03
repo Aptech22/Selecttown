@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>Compare Product</title>
+</head>
+<body>
+
+
+
+<div class="container">
+    <h1 class="text-center fw-bold display-5 my-5 text-uppercase">Brand <span class="badge bg-dark">Phone</span></h1>
+    <div class="row">
+        <div class="col-lg-6 col-md-12 ">
+          <div class="form-group">
+                <label for="Brand1">Select Brand</label>
+                <select class="form-select" id="Brand1" onchange="SelectBrand1()">
+                    <option disabled selected>Select...</option>
+                    <option>APPLE</option>
+                    <option>GOOGLE PIXEL</option>
+                    <option>SAMSUNG</option>
+                    <option>OPPO</option>
+                    <option>NOKIA</option>
+                </select>
+          </div>
+
+          <div class="form-group">
+                <label for="Model1">Select model</label>
+                <select class="form-select" id="Model1" onchange="SelectModel1()">
+                    <option disabled selected>Select...</option>
+                    
+                </select>
+          </div>
+
+          <div class="form-group" id="result">
+                
+          </div>
+        </div>
+
+        <div class="col-lg-6 col-md-12">
+          <div class="form-group">
+                <label for="Brand2">Select Brand</label>
+                <select class="form-select" id="Brand2" onchange="SelectBrand2()">
+                    <option disabled selected>Select...</option>
+                    <option>APPLE</option>
+                    <option>GOOGLE PIXEL</option>
+                    <option>SAMSUNG</option>
+                    <option>OPPO</option>
+                    <option>NOKIA</option>
+                </select>
+          </div>
+
+          <div class="form-group">
+                <label for="Model2">Select model</label>
+                <select class="form-select" id="Model2" onchange="SelectModel2()">
+                    <option disabled selected>Select...</option>
+                    
+                </select>
+          </div>
+
+          <div class="form-group" id="result2">
+                
+          </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+
+<script>
+
+function SelectBrand1()
+{
+  var BRAND1= document.getElementById("Brand1").value;
+   var MODEL1 = document.getElementById("Model1");
+   switch (BRAND1) {
+    case "APPLE":
+        MODEL1.innerHTML = `
+            <select>
+                <option disabled selected>Select...</option>
+                <option>iPhone X</option>
+                <option>iPhone XS</option>
+                <option>iPhone XS Max</option>
+                <option>iPhone XR</option>
+                <option>iPhone 11</option>
+                <option>iPhone 11 Pro</option>
+                <option>iPhone 11 Pro Max</option>
+                <option>iPhone SE (2nd generation)</option>
+                <option>iPhone 12 Mini</option>
+                <option>iPhone 12</option>
+                <option>iPhone 12 Pro</option>
+                <option>iPhone 12 Pro Max</option>
+                <option>iPhone 13 Mini</option>
+                <option>iPhone 13</option>
+                <option>iPhone 13 Pro</option>
+                <option>iPhone 13 Pro Max</option>
+                <option>iPhone SE (3rd generation)</option>
+                <option>iPhone 14</option>
+                <option>iPhone 14 Plus</option>
+                <option>iPhone 14 Pro</option>
+                <option>iPhone 14 Pro Max</option>
+                <option>iPhone 15</option>
+                <option>iPhone 15 Plus</option>
+                <option>iPhone 15 Pro</option>
+                <option>iPhone 15 Pro Max</option>
+            </select>
+        `;
+        break;
+
+    case "GOOGLE PIXEL":
+        MODEL1.innerHTML = `
+            <select>
+                <option disabled selected>Select...</option>
+                <option>Pixel 4</option>
+                <option>Pixel 4 XL</option>
+                <option>Pixel 4a</option>
+                <option>Pixel 4a 5G</option>
+                <option>Pixel 5</option>
+                <option>Pixel 5a</option>
+                <option>Pixel 6</option>
+                <option>Pixel 6 Pro</option>
+                <option>Pixel 6a</option>
+                <option>Pixel 7</option>
+                <option>Pixel 7 Pro</option>
+                <option>Pixel 7a</option>
+                <option>Pixel 8</option>
+                <option>Pixel 8 Pro</option>
+                <option>Pixel 8a</option>
+            </select>
+        `;
+        break;
+
+    case "SAMSUNG":
+        MODEL1.innerHTML = `
+            <select>
+                <option disabled selected>Select...</option>
+                <option>Galaxy S20</option>
+                <option>Galaxy S20+</option>
+                <option>Galaxy S20 Ultra</option>
+                <option>Galaxy S21</option>
+                <option>Galaxy S21+</option>
+                <option>Galaxy S21 Ultra</option>
+                <option>Galaxy S22</option>
+                <option>Galaxy S22+</option>
+                <option>Galaxy S22 Ultra</option>
+                <option>Galaxy S23</option>
+                <option>Galaxy S23+</option>
+                <option>Galaxy S23 Ultra</option>
+                <option>Galaxy S24</option>
+                <option>Galaxy S24+</option>
+                <option>Galaxy S24 Ultra</option>
+                <option>Galaxy A52</option>
+                <option>Galaxy A72</option>
+                <option>Galaxy A73</option>
+                <option>Galaxy Z Fold 3</option>
+                <option>Galaxy Z Fold 4</option>
+                <option>Galaxy Z Fold 5</option>
+                <option>Galaxy Z Flip 3</option>
+                <option>Galaxy Z Flip 4</option>
+                <option>Galaxy Z Flip 5</option>
+            </select>
+        `;
+        break;
+
+    case "OPPO":
+        MODEL1.innerHTML = `
+            <select>
+                <option disabled selected>Select...</option>
+                <option>Oppo F17</option>
+                <option>Oppo F19</option>
+                <option>Oppo F19 Pro</option>
+                <option>Oppo F21 Pro</option>
+                <option>Oppo A53</option>
+                <option>Oppo A54</option>
+                <option>Oppo A74</option>
+                <option>Oppo A76</option>
+                <option>Oppo A96</option>
+                <option>Oppo Reno 6</option>
+                <option>Oppo Reno 7</option>
+                <option>Oppo Reno 8</option>
+                <option>Oppo Reno 9</option>
+                <option>Oppo Find X3</option>
+                <option>Oppo Find X5</option>
+                <option>Oppo Find N2 Flip</option>
+            </select>
+        `;
+        break;
+
+    case "NOKIA":
+        MODEL1.innerHTML = `
+            <select>
+                <option disabled selected>Select...</option>
+                <option>Nokia 5.3</option>
+                <option>Nokia 5.4</option>
+                <option>Nokia 6.2</option>
+                <option>Nokia 7.2</option>
+                <option>Nokia 8.3 5G</option>
+                <option>Nokia G10</option>
+                <option>Nokia G20</option>
+                <option>Nokia G21</option>
+                <option>Nokia G50</option>
+                <option>Nokia X10</option>
+                <option>Nokia X20</option>
+                <option>Nokia XR20</option>
+                <option>Nokia C21</option>
+                <option>Nokia C32</option>
+            </select>
+        `;
+        break;
+}
+
+   
+}
+
+function SelectModel1()
+{
+    
+ var MODEL1= document.getElementById("Model1").value;
+  var  ShowData= document.getElementById("result");
+
+  
+  switch(MODEL1)
+  {
+    case "iPhone X":ShowData.innerHTML=`
+            <div class="card">
+                    <div class="card-body">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAH1A9feG4y-YaUphwgzSNm-oY4DE3o6v6qQ&s" class="img-fluid">
+                        <div class="card-title">
+                            <h5>iPhone x</h5>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                            <a href="#" class="btn btn-sm btn-danger">buynow</a>
+                        </div>
+                    </div>
+                </div>
+    
+    `;
+    break
+
+     case "Pixel 4":ShowData.innerHTML=`
+            <div class="card">
+                    <div class="card-body">
+                        <img src="assets/Pixel4.jpg" class="img-fluid">
+                        <div class="card-title">
+                            <h5>Pixel 4/h5>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                            <a href="#" class="btn btn-sm btn-danger">buynow</a>
+                        </div>
+                    </div>
+                </div>
+    
+    `;
+    break
+  
+     case "Galaxy S20":ShowData.innerHTML=`
+            <div class="card">
+                    <div class="card-body">
+                        <img src="assets/sams.jfif" class="img-fluid">
+                        <div class="card-title">
+                            <h5>Galaxy S20</h5>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                            <a href="#" class="btn btn-sm btn-danger">buynow</a>
+                        </div>
+                    </div>
+                </div>
+    
+    `;
+    break;
+
+     case "Oppo F17":ShowData.innerHTML=`
+            <div class="card">
+                    <div class="card-body">
+                        <img src="assets/opo.jfif" class="img-fluid">
+                        <div class="card-title">
+                            <h5>iPhone x</h5>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                            <a href="#" class="btn btn-sm btn-danger">buynow</a>
+                        </div>
+                    </div>
+                </div>
+    
+    `;
+  
+   
+    break;
+
+
+     case "Nokia 5.3":ShowData.innerHTML=`
+            <div class="card">
+                    <div class="card-body">
+                        <img src="assets/Nokia.jfif" class="img-fluid">
+                        <div class="card-title">
+                            <h5>iPhone x</h5>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                            <a href="#" class="btn btn-sm btn-danger">buynow</a>
+                        </div>
+                    </div>
+                </div>
+    
+    `;
+  
+   
+    break;
+  }
+
+}
+
+
+
+
+//second dropdown code
+
+function SelectBrand2()
+{
+  var BRAND1= document.getElementById("Brand2").value;
+   var MODEL1 = document.getElementById("Model2");
+   switch (BRAND1) {
+    case "APPLE":
+        MODEL1.innerHTML = `
+            <select>
+                <option disabled selected>Select...</option>
+                <option>iPhone X</option>
+                <option>iPhone XS</option>
+                <option>iPhone XS Max</option>
+                <option>iPhone XR</option>
+                <option>iPhone 11</option>
+                <option>iPhone 11 Pro</option>
+                <option>iPhone 11 Pro Max</option>
+                <option>iPhone SE (2nd generation)</option>
+                <option>iPhone 12 Mini</option>
+                <option>iPhone 12</option>
+                <option>iPhone 12 Pro</option>
+                <option>iPhone 12 Pro Max</option>
+                <option>iPhone 13 Mini</option>
+                <option>iPhone 13</option>
+                <option>iPhone 13 Pro</option>
+                <option>iPhone 13 Pro Max</option>
+                <option>iPhone SE (3rd generation)</option>
+                <option>iPhone 14</option>
+                <option>iPhone 14 Plus</option>
+                <option>iPhone 14 Pro</option>
+                <option>iPhone 14 Pro Max</option>
+                <option>iPhone 15</option>
+                <option>iPhone 15 Plus</option>
+                <option>iPhone 15 Pro</option>
+                <option>iPhone 15 Pro Max</option>
+            </select>
+        `;
+        break;
+
+    case "GOOGLE PIXEL":
+        MODEL1.innerHTML = `
+            <select>
+                <option disabled selected>Select...</option>
+                <option>Pixel 4</option>
+                <option>Pixel 4 XL</option>
+                <option>Pixel 4a</option>
+                <option>Pixel 4a 5G</option>
+                <option>Pixel 5</option>
+                <option>Pixel 5a</option>
+                <option>Pixel 6</option>
+                <option>Pixel 6 Pro</option>
+                <option>Pixel 6a</option>
+                <option>Pixel 7</option>
+                <option>Pixel 7 Pro</option>
+                <option>Pixel 7a</option>
+                <option>Pixel 8</option>
+                <option>Pixel 8 Pro</option>
+                <option>Pixel 8a</option>
+            </select>
+        `;
+        break;
+
+    case "SAMSUNG":
+        MODEL1.innerHTML = `
+            <select>
+                <option disabled selected>Select...</option>
+                <option>Galaxy S20</option>
+                <option>Galaxy S20+</option>
+                <option>Galaxy S20 Ultra</option>
+                <option>Galaxy S21</option>
+                <option>Galaxy S21+</option>
+                <option>Galaxy S21 Ultra</option>
+                <option>Galaxy S22</option>
+                <option>Galaxy S22+</option>
+                <option>Galaxy S22 Ultra</option>
+                <option>Galaxy S23</option>
+                <option>Galaxy S23+</option>
+                <option>Galaxy S23 Ultra</option>
+                <option>Galaxy S24</option>
+                <option>Galaxy S24+</option>
+                <option>Galaxy S24 Ultra</option>
+                <option>Galaxy A52</option>
+                <option>Galaxy A72</option>
+                <option>Galaxy A73</option>
+                <option>Galaxy Z Fold 3</option>
+                <option>Galaxy Z Fold 4</option>
+                <option>Galaxy Z Fold 5</option>
+                <option>Galaxy Z Flip 3</option>
+                <option>Galaxy Z Flip 4</option>
+                <option>Galaxy Z Flip 5</option>
+            </select>
+        `;
+        break;
+
+    case "OPPO":
+        MODEL1.innerHTML = `
+            <select>
+                <option disabled selected>Select...</option>
+                <option>Oppo F17</option>
+                <option>Oppo F19</option>
+                <option>Oppo F19 Pro</option>
+                <option>Oppo F21 Pro</option>
+                <option>Oppo A53</option>
+                <option>Oppo A54</option>
+                <option>Oppo A74</option>
+                <option>Oppo A76</option>
+                <option>Oppo A96</option>
+                <option>Oppo Reno 6</option>
+                <option>Oppo Reno 7</option>
+                <option>Oppo Reno 8</option>
+                <option>Oppo Reno 9</option>
+                <option>Oppo Find X3</option>
+                <option>Oppo Find X5</option>
+                <option>Oppo Find N2 Flip</option>
+            </select>
+        `;
+        break;
+
+    case "NOKIA":
+        MODEL1.innerHTML = `
+            <select>
+                <option disabled selected>Select...</option>
+                <option>Nokia 5.3</option>
+                <option>Nokia 5.4</option>
+                <option>Nokia 6.2</option>
+                <option>Nokia 7.2</option>
+                <option>Nokia 8.3 5G</option>
+                <option>Nokia G10</option>
+                <option>Nokia G20</option>
+                <option>Nokia G21</option>
+                <option>Nokia G50</option>
+                <option>Nokia X10</option>
+                <option>Nokia X20</option>
+                <option>Nokia XR20</option>
+                <option>Nokia C21</option>
+                <option>Nokia C32</option>
+            </select>
+        `;
+        break;
+}
+
+   
+}
+
+
+
+function SelectModel2()
+{
+    
+ var MODEL1= document.getElementById("Model2").value;
+  var  ShowData= document.getElementById("result2");
+
+  
+  switch(MODEL1)
+  {
+    case "iPhone X":ShowData.innerHTML=`
+            <div class="card">
+                    <div class="card-body">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAH1A9feG4y-YaUphwgzSNm-oY4DE3o6v6qQ&s" class="img-fluid">
+                        <div class="card-title">
+                            <h5>iPhone x</h5>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                            <a href="#" class="btn btn-sm btn-danger">buynow</a>
+                        </div>
+                    </div>
+                </div>
+    
+    `;
+    break
+
+     case "Pixel 4":ShowData.innerHTML=`
+            <div class="card">
+                    <div class="card-body">
+                        <img src="assets/Pixel4.jpg" class="img-fluid">
+                        <div class="card-title">
+                            <h5>Pixel 4/h5>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                            <a href="#" class="btn btn-sm btn-danger">buynow</a>
+                        </div>
+                    </div>
+                </div>
+    
+    `;
+    break
+  
+     case "Galaxy S20":ShowData.innerHTML=`
+            <div class="card">
+                    <div class="card-body">
+                        <img src="assets/sams.jfif" class="img-fluid">
+                        <div class="card-title">
+                            <h5>Galaxy S20</h5>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                            <a href="#" class="btn btn-sm btn-danger">buynow</a>
+                        </div>
+                    </div>
+                </div>
+    
+    `;
+    break;
+
+     case "Oppo F17":ShowData.innerHTML=`
+            <div class="card">
+                    <div class="card-body">
+                        <img src="assets/opo.jfif" class="img-fluid">
+                        <div class="card-title">
+                            <h5>iPhone x</h5>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                            <a href="#" class="btn btn-sm btn-danger">buynow</a>
+                        </div>
+                    </div>
+                </div>
+    
+    `;
+  
+   
+    break;
+
+
+     case "Nokia 5.3":ShowData.innerHTML=`
+            <div class="card">
+                    <div class="card-body">
+                        <img src="assets/Nokia.jfif" class="img-fluid">
+                        <div class="card-title">
+                            <h5>iPhone x</h5>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                            <a href="#" class="btn btn-sm btn-danger">buynow</a>
+                        </div>
+                    </div>
+                </div>
+    
+    `;
+  
+   
+    break;
+  }
+
+}
+
+
+</script>
+
+</body>
+</html>
+
+
+
